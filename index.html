@@ -1,106 +1,344 @@
+
 <!DOCTYPE html>
 <html lang="zh-CN">
 <head>
-  <meta charset="UTF-8" />
-  <title>叶宁 | 南京邮电大学 教授 · 学者主页</title>
-  <link rel="stylesheet" href="css/style.css" />
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>叶宁教授 | 学者个人主页</title>
+
+    <meta name="description"
+          content="叶宁教授个人学术主页，介绍个人经历、科研项目、研究方向与学术成果。">
+
+    <meta name="keywords"
+          content="叶宁,教授,学术研究,科研项目,计算机科学">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+          rel="stylesheet">
+
+    <link rel="stylesheet" href="css/style.css">
 </head>
-<body id="top">
-   
 
-  <!-- 1. 顶部导航条 -->
-  <header>
-    <nav class="nav-links">
-      <a href="#top">个人简介</a>
-      <a href="#admissionSec">招生信息</a>
-      <a href="#researchSec">主要研究领域</a>
-      <a href="#projectSec">科研项目与学术产出</a>
-      <a href="#contactSec">联系方式</a>
-    </nav>
-  </header>
-  
+<body>
 
+<!-- NAVIGATION -->
+<header class="navbar">
+    <div class="nav-container">
 
+        <a href="#home" class="logo">
+            PROF. <span>YE</span>
+        </a>
 
-  
- <!-- 2. 个人简介 -->
-  <section class="hero">
-    <h1>叶宁</h1>
-    <p>教授，工学博士，硕士生导师，南京邮电大学计算机学院、软件学院、网络空间安全学院。邮箱：yening@njupt.edu.cn</p>
-  </section>
+        <button class="menu-toggle" id="menuToggle"
+                aria-label="打开导航菜单"
+                aria-expanded="false">
+            <span></span>
+            <span></span>
+            <span></span>
+        </button>
 
-  
-  <!-- 3. 硕士研究生招生学科 -->
-  <section id="admissionSec">
-    <h2>硕士研究生招生信息</h2>
-    <p>(081200) 计算机科学与技术 (学术型) | (085404) 计算机技术 (专业型)</p>
-  </section>
+        <nav id="navMenu">
+            <a href="#home">首页</a>
+            <a href="#about">个人简介</a>
+            <a href="#works">作品</a>
+            <a href="#research">学术研究</a>
+            <a href="#publications">学术成果</a>
+            <a href="#contact">联系方式</a>
+        </nav>
 
-
-
-  <!-- 4. 主要研究方向 -->
-  <section class="section" id="researchSec">
-    <div class="container">
-      <div class="sec-header">
-        <h2 class="sec-title">主要研究领域</h2>
-        <span class="sec-en">Research Interests</span>
-      </div>
-      <div class="research-grid">
-        <div class="res-card">
-          <span class="res-num">方向 01</span>
-          <h3>基于传感网的数据处理技术</h3>
-          <p>本研究方向以无线传感器网络为基础，着重研究感知数据的压缩与聚合技术、基于QoS的感知数据收集方法等。</p>
-        </div>
-        <div class="res-card">
-          <span class="res-num">方向 02</span>
-          <h3>面向普适服务的计算机软件技术</h3>
-          <p>着重研究支持普适服务应用的软件体系结构、基础中间件技术、安全及隐私保护关键技术等。</p>
-        </div>
-      </div>
     </div>
-  </section>
+</header>
 
-  <!-- 5. 科研项目与学术成果概览 -->
-  <section class="section" id="projectSec">
-    <div class="container">
-      <div class="sec-header">
-        <h2 class="sec-title">科研项目与学术产出</h2>
-        <span class="sec-en">Projects, Publications &amp; Awards</span>
-      </div>
-      <div class="stats-row">
-        <div class="stat-box"><strong>39 篇</strong><span>国内外核心期刊发表论文</span></div>
-        <div class="stat-box"><strong>10 项</strong><span>开发者获得软件著作权</span></div>
-        <div class="stat-box"><strong>5 类</strong><span>国家自然科学基金等科研项目</span></div>
-        <div class="stat-box"><strong>2 项</strong><span>省市级科学技术进步奖</span></div>
-      </div>
-      <div class="list-panel">
-        <h3 style="font-size:16px;color:var(--primary);margin-bottom:10px;">代表性科研项目与科技奖励：</h3>
-        <ul class="honor-list">
-          <li><span><strong>国家级科研项目：</strong>参加和主持国家自然科学基金项目</span><span class="year-pill">国家级项目</span></li>
-          <li><span><strong>省部级科研项目：</strong>江苏省自然科学基金、江苏省高校自然科学基金等</span><span class="year-pill">省部级项目</span></li>
-          <li><span><strong>江苏省科学技术进步奖二等奖</strong></span><span class="year-pill">2009年</span></li>
-          <li><span><strong>南京市科学技術进步奖三等奖</strong></span><span class="year-pill">2008年</span></li>
-        </ul>
-      </div>
-    </div>
-  </section>
 
-  <!-- 5. 联系方式与页脚 -->
-  <footer id="contactSec">
-    <div class="container">
-      <div class="footer-inner">
-        <div>
-          <strong style="color:#fff;font-size:16px;">叶宁 教授 · 南京邮电大学</strong>
-          <p style="margin-top:4px;">单位：南京邮电大学 计算机学院、软件学院、网络空间安全学院</p>
-          <p>电子邮箱：yening@njupt.edu.cn</p>
+<!-- HERO -->
+<section id="home" class="hero">
+
+    <div class="hero-overlay"></div>
+
+    <div class="hero-content">
+
+        <p class="hero-label">
+            PROFESSOR · RESEARCHER · SCHOLAR
+        </p>
+
+        <h1>叶宁</h1>
+
+        <h2>教授 · 工学博士 · 硕士生导师</h2>
+
+        <p class="hero-description">
+            专注于计算机科学、数据处理技术与软件系统研究，
+            探索科技创新与学术研究的更多可能。
+        </p>
+
+        <div class="hero-buttons">
+            <a href="#research" class="btn btn-primary">
+                探索研究领域
+            </a>
+
+            <a href="#about" class="btn btn-outline">
+                了解更多
+            </a>
         </div>
-      </div>
-      <div class="copy-line">
-        © 2026 Prof. Ning Ye (叶宁) · Nanjing University of Posts and Telecommunications
-      </div>
-    </div>
-  </footer>
 
-  <script src="js/main.js"></script>
+    </div>
+
+    <div class="hero-bottom">
+        <span>SCROLL TO EXPLORE</span>
+        <span class="scroll-line"></span>
+    </div>
+
+</section>
+
+
+<!-- ABOUT -->
+<section id="about" class="section about-section">
+
+    <div class="container">
+
+        <div class="section-heading">
+            <span>01 / ABOUT</span>
+            <h2>个人简介</h2>
+            <p>About Me</p>
+        </div>
+
+        <div class="about-grid">
+
+            <div class="about-image">
+                <img src="images/professor.jpg"
+                     alt="教授个人照片">
+            </div>
+
+            <div class="about-content">
+
+                <h3>叶宁</h3>
+
+                <p class="about-title">
+                    教授 · 工学博士 · 硕士生导师
+                </p>
+
+                <p>
+                    现任南京邮电大学相关学院教授，
+                    长期从事计算机科学与技术领域的教学和科研工作。
+                </p>
+
+                <p>
+                    研究兴趣包括传感网络数据处理、
+                    软件体系结构、普适计算及相关技术。
+                </p>
+
+                <div class="about-info">
+                    <p><strong>单位：</strong>南京邮电大学</p>
+                    <p><strong>职称：</strong>教授</p>
+                    <p><strong>学位：</strong>工学博士</p>
+                    <p><strong>邮箱：</strong>yening@njupt.edu.cn</p>
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- WORKS -->
+<section id="works" class="section works-section">
+
+    <div class="container">
+
+        <div class="section-heading">
+            <span>02 / WORKS</span>
+            <h2>代表作品</h2>
+            <p>Selected Works & Projects</p>
+        </div>
+
+        <div class="works-grid">
+
+            <article class="work-card">
+                <img src="images/project-01.jpg"
+                     alt="科研项目一">
+
+                <div class="work-content">
+                    <span>PROJECT 01</span>
+                    <h3>科研项目名称一</h3>
+                    <p>项目背景、研究目标及主要成果介绍。</p>
+                    <a href="#">了解项目 →</a>
+                </div>
+            </article>
+
+            <article class="work-card">
+                <img src="images/project-02.jpg"
+                     alt="科研项目二">
+
+                <div class="work-content">
+                    <span>PROJECT 02</span>
+                    <h3>科研项目名称二</h3>
+                    <p>项目研究内容、技术路线及应用价值。</p>
+                    <a href="#">了解项目 →</a>
+                </div>
+            </article>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- RESEARCH -->
+<section id="research" class="section research-section">
+
+    <div class="container">
+
+        <div class="section-heading">
+            <span>03 / RESEARCH</span>
+            <h2>学术研究</h2>
+            <p>Research Interests</p>
+        </div>
+
+        <div class="research-grid">
+
+            <article class="research-card">
+                <div class="research-number">01</div>
+                <h3>传感网数据处理技术</h3>
+                <p>
+                    研究感知数据的压缩与聚合技术、
+                    基于服务质量的感知数据收集方法等。
+                </p>
+                <span>DATA PROCESSING</span>
+            </article>
+
+            <article class="research-card">
+                <div class="research-number">02</div>
+                <h3>普适服务计算技术</h3>
+                <p>
+                    研究普适服务应用的软件体系结构、
+                    基础中间件、安全与隐私保护技术。
+                </p>
+                <span>SOFTWARE SYSTEMS</span>
+            </article>
+
+            <article class="research-card">
+                <div class="research-number">03</div>
+                <h3>新兴交叉研究方向</h3>
+                <p>
+                    可根据老师真实的研究项目、
+                    最新论文和科研成果补充。
+                </p>
+                <span>FUTURE RESEARCH</span>
+            </article>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- PUBLICATIONS -->
+<section id="publications" class="section publications-section">
+
+    <div class="container">
+
+        <div class="section-heading">
+            <span>04 / PUBLICATIONS</span>
+            <h2>学术成果</h2>
+            <p>Publications & Achievements</p>
+        </div>
+
+        <div class="achievement-grid">
+
+            <div class="achievement">
+                <strong>39+</strong>
+                <span>学术论文</span>
+            </div>
+
+            <div class="achievement">
+                <strong>10+</strong>
+                <span>软件著作权</span>
+            </div>
+
+            <div class="achievement">
+                <strong>05+</strong>
+                <span>科研项目类别</span>
+            </div>
+
+            <div class="achievement">
+                <strong>02+</strong>
+                <span>科技奖励</span>
+            </div>
+
+        </div>
+
+        <div class="publication-list">
+
+            <article>
+                <span>PUBLICATION / 01</span>
+                <h3>代表性学术论文标题</h3>
+                <p>作者 · 期刊名称 · 发表年份</p>
+            </article>
+
+            <article>
+                <span>PUBLICATION / 02</span>
+                <h3>代表性学术论文标题</h3>
+                <p>作者 · 会议名称 · 发表年份</p>
+            </article>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- CONTACT -->
+<section id="contact" class="section contact-section">
+
+    <div class="container">
+
+        <div class="section-heading">
+            <span>05 / CONTACT</span>
+            <h2>联系我</h2>
+            <p>Get In Touch</p>
+        </div>
+
+        <div class="contact-content">
+
+            <h3>学术交流 · 科研合作</h3>
+
+            <p>
+                欢迎就学术研究、科研合作及研究生培养等事宜联系。
+            </p>
+
+            <a href="mailto:yening@njupt.edu.cn"
+               class="btn btn-primary">
+                <i class="fas fa-envelope"></i>
+                发送邮件
+            </a>
+
+            <p class="contact-email">
+                yening@njupt.edu.cn
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- FOOTER -->
+<footer>
+    <p>© <span id="year"></span> Prof. Ning Ye</p>
+    <p>Academic Personal Website · Designed & Developed with Care</p>
+</footer>
+
+
+<script src="js/main.js"></script>
+
 </body>
 </html>
