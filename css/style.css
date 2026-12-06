@@ -633,3 +633,23 @@ footer p + p {
         font-size: 30px;
     }
 }
+
+
+
+
+
+
+
+footer a {
+    color: #2980B9;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+footer a:hover {
+    color: #D4A017;
+    text-decoration: underline;
+}
+
+
+
